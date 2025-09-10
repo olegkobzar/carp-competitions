@@ -1,0 +1,312 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.2;
+    min-width: 320px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+    transition: all .3s;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #006400;
+    }
+
+    &.disabled {
+        pointer-events: none;
+        opacity: .5;
+    }
+}
+
+.btn-link {
+    color: #006400;
+    text-decoration: none;
+
+    &:hover {
+        color: #000;
+        transition: all .3s;
+    }
+}
+
+.table-wrap {
+    overflow: auto;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+
+    &-big-fish {
+        width: 600px;
+    }
+
+    &-additional-info {
+        width: 350px;
+
+        tbody {
+            td {
+                &:first-child {
+                    text-align: left;
+                }
+            }
+        }
+    }
+
+    &-big-car-amur {
+        width: 700px;
+    }
+
+    thead,
+    .row-head {
+        background-color: rgb(227, 223, 235);
+    }
+
+    th,
+    td {
+        border: 1px solid #111;
+        padding: 3px 5px;
+        font-weight: 700;
+    }
+
+    .align-left {
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .normal-weight {
+        font-weight: 400;
+    }
+
+    tbody {
+        .total-row {
+            background-color: rgb(227, 223, 235, .3);
+        }
+    }
+}
+
+.content-wrap {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 0 0 30px;
+
+    .tables-wrap {
+        flex-grow: 1;
+        position: relative;
+    }
+
+    .intrigue-box {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        white-space: nowrap;
+        font-size: 18px;
+        font-weight: 700;
+    }
+}
+
+.head-box {
+    text-align: center;
+
+    &-title {
+        font-size: 60px;
+        margin: 0;
+        text-transform: uppercase;
+        font-weight: 900;
+        font-style: italic;
+    }
+
+    &-subtitle {
+        margin: 0;
+        text-transform: uppercase;
+        font-style: italic;
+        font-size: 32px;
+    }
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px 5px 0;
+    cursor: pointer;
+    position: relative;
+    color: #e9c31b;
+    text-decoration: none;
+
+    svg {
+        min-width: 24px;
+        margin-right: 5px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .table-wrap .custom-table.list-box-table {
+        width: 100%;
+    }
+}
+
+input {
+    display: block;
+    width: 100%;
+    border: 1px solid #ccc;
+    height: 36px;
+    transition: all .3s;
+    padding: 0 10px;
+    border-radius: 5px;
+    font-size: 16px;
+
+    &:focus {
+        outline: none;
+        border-color: #006400;
+    }
+}
+
+.table-with-medals {
+    tbody {
+        tr:nth-child(1),
+        tr:nth-child(2),
+        tr:nth-child(3) {
+            .medal-icon {
+                position: relative;
+
+                &:before {
+                    position: absolute;
+                    content: '';
+                    width: 24px;
+                    height: 24px;
+                    background-size: contain;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%) rotate(-10deg);
+                }
+            }
+        }
+
+        tr:nth-child(1) {
+            .medal-icon {
+                &:before {
+                    background-image: url(./images/medal-1.png);
+                }
+            }
+        }
+
+        tr:nth-child(2) {
+            .medal-icon {
+                &:before {
+                    background-image: url(./images/medal-2.png);
+                }
+            }
+        }
+
+        tr:nth-child(3) {
+            .medal-icon {
+                &:before {
+                    background-image: url(./images/medal-3.png);
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .table-with-medals {
+        tbody {
+            tr:nth-child(1) {
+                .medal-icon {
+                    &:before {
+                        transform: translate(-50%, -50%) rotate(-10deg) scale(0.8);
+                    }
+                }
+            }
+
+            tr:nth-child(2) {
+                .medal-icon {
+                    &:before {
+                        transform: translate(-50%, -50%) rotate(-10deg) scale(0.8);
+                    }
+                }
+            }
+
+            tr:nth-child(3) {
+                .medal-icon {
+                    &:before {
+                        transform: translate(-50%, -50%) rotate(-10deg) scale(0.8);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .head-box-title {
+        font-size: 6vw;
+    }
+
+    .head-box-subtitle {
+        font-size: 3.3vw;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .head-box-title {
+        span {
+
+            &:before,
+            &:after {
+                border-radius: 5px;
+            }
+
+            &:after {
+                width: 100%;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .table-wrap {
+        font-size: 11px;
+
+        .custom-table {
+            // width: 800px;
+
+            &-big-fish {
+                width: 100%;
+            }
+
+            &-big-car-amur {
+                width: 100%;
+            }
+        }
+
+        .custom-table-additional-info {
+            width: 350px;
+            max-width: 100%;
+        }
+    }
+}

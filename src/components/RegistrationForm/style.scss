@@ -1,0 +1,32 @@
+.registration-form {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+
+    h2 {
+        margin: 0 0 20px;
+    }
+
+    &__error-message {
+        color: red;
+    }
+
+    &__row {
+        margin-bottom: 15px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__table {
+        margin-bottom: 50px;
+
+        .table-wrap .custom-table {
+            width: 100%;
+        }
+    }
+}

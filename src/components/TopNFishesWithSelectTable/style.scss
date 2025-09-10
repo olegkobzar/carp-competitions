@@ -1,0 +1,26 @@
+.heading-with-input {
+    display: flex;
+    align-items: center;
+
+    select {
+        width: 55px;
+        height: 36px;
+        margin: 0 10px;
+        padding: 0 5px;
+        border: 1px solid #ccc;
+        transition: all 0.3s;
+        border-radius: 5px;
+        font-size: 16px;
+
+        &:focus {
+            outline: none;
+            border-color: #006400;
+        }
+    }
+}
+
+.custom-table-top-fishes {
+    .cell-amur {
+        color: #2054aa;
+    }
+}

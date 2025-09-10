@@ -1,0 +1,49 @@
+.admin-settings {
+    padding: 0 15px 30px;
+
+    &__create-new {
+        margin-bottom: 20px;
+        display: flex;
+        flex-wrap: wrap;
+
+        .btn {
+            margin-right: 20px;
+            margin-bottom: 5px;
+        }
+    }
+
+    .custom-table {
+        white-space: nowrap;
+
+        th:nth-child(11),
+        td:nth-child(11) {
+            width: 400px;
+            max-width: 400px;
+            overflow: hidden;
+        }
+    }
+
+    .back-link {
+        margin-bottom: 15px;
+    }
+
+    &-list-item {
+        border: 1px solid #111;
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+    &-list-row {
+        display: flex;
+        margin-bottom: 5px;
+    }
+
+    &-col-name {
+        width: 250px;
+    }
+
+    &-col-value {
+        width: calc(100% - 250px);
+    }
+}

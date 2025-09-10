@@ -1,0 +1,25 @@
+.rules-content {
+    overflow: hidden;
+
+    h1,
+    h2 {
+        text-align: center;
+    }
+
+    ul {
+        li {
+            margin-bottom: 10px;
+        }
+    }
+
+    &__row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -20px;
+    }
+
+    &__col {
+        width: 50%;
+        padding: 0 20px;
+    }
+}

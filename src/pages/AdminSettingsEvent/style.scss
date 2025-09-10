@@ -1,0 +1,43 @@
+.admin-settings-event {
+    padding: 30px 0;
+
+    &__row {
+        margin-bottom: 15px;
+    }
+
+    &__label {
+        margin-bottom: 5px;
+        color: #514d4d;
+    }
+
+    &__box {
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 20px;
+        margin-bottom: 15px;
+
+        &-line {
+            display: flex;
+            align-items: center;
+
+            input[type="radio"] {
+                width: 25px;
+                height: 25px;
+                margin-right: 10px;
+            }
+
+            span {
+                display: flex;
+                align-items: center;
+            }
+        }
+    }
+
+    &__number {
+        width: 100px;
+    }
+
+    .back-link {
+        margin-bottom: 15px;
+    }
+}
